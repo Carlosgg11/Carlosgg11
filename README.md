@@ -16,22 +16,22 @@
 
 ---
 
-## 👨‍💻 Sobre mí
+##  Sobre mí
 
 ```yaml
 nombre: Carlos Maldonado
 username: Carlosgg11
-ubicación: Guatemala 🌎
+ubicación: Guatemala 
 estudio: Ingeniería en Sistemas - UMG
 lenguajes: [Java, C#, Python, JavaScript, C++]
 intereses: [Compiladores, SO, BD, Arduino, Desarrollo Web]
 ```
 
-> 🎯 Estudiante de Ingeniería apasionado por el desarrollo de software, desde compiladores hasta sistemas embebidos. Me encanta construir proyectos que resuelven problemas reales y entender cómo funcionan las cosas desde adentro.
+>  Estudiante de Ingeniería apasionado por el desarrollo de software, desde compiladores hasta sistemas embebidos. Me encanta construir proyectos que resuelven problemas reales y entender cómo funcionan las cosas desde adentro.
 
 ---
 
-## 🛠️ Stack Tecnológico
+##  Stack Tecnológico
 
 <div align="center">
 
@@ -58,47 +58,47 @@ intereses: [Compiladores, SO, BD, Arduino, Desarrollo Web]
 
 ---
 
-## 📌 Repositorios Destacados
+##  Repositorios Destacados
 
-### 🔥 Proyectos Principales
-
-| Proyecto | Tecnología | Descripción |
-|:---------|:-----------|:------------|
-| [**🌺 FlowerSys-Salmo23**](https://github.com/Carlosgg11/FlowerSys-Salmo23) | `HTML` `C#` | Sistema integral para floristería - automatización de procesos |
-| [**🛒 Proyecto_Angular_POS**](https://github.com/Carlosgg11/Proyecto_Angular_POS) | `Angular` `C#` | Punto de venta moderno con Angular + C# (OpenCode) |
-| [**📜 AcaLangCompiler**](https://github.com/Carlosgg11/AcaLangCompiler) | `Java` `ANTLR` | Compilador completo con análisis léxico, sintáctico y semántico |
-| [**🔤 Analizador Léxico Web**](https://github.com/Carlosgg11/Analizador-lexico-web) | `JavaScript` | Analizador de código fuente para 10 lenguajes |
-
-### 💡 Sistemas Operativos y Concurrencia
+###  Proyectos Principales
 
 | Proyecto | Tecnología | Descripción |
 |:---------|:-----------|:------------|
-| [**📊 Gestión de Procesos**](https://github.com/Carlosgg11/Proyecto-de-gesti-n-de-procesos.-) | `C++` | Simulación CPU + RAM con FCFS, SJF, RR |
-| [**🧵 Simulador de Hilos**](https://github.com/Carlosgg11/Simulaci-n-de-hilos-en-C-) | `C++` | Demostración de hilos en paralelo |
-| [**🍝 Filósofos Comensales**](https://github.com/Carlosgg11/Simulador-de-Concurrencia-y-Prevenci-n-de-Interbloqueos) | `C#` | Concurrencia y prevención de interbloqueos |
-| [**🔒 Simulador Deadlocks**](https://github.com/Carlosgg11/Interbloqueos-Deadlocks-en-C-) | `C` | Algoritmos con y sin deadlock |
+| [** FlowerSys-Salmo23**](https://github.com/Carlosgg11/FlowerSys-Salmo23) | `HTML` `C#` | Sistema integral para floristería - automatización de procesos |
+| [** Proyecto_Angular_POS**](https://github.com/Carlosgg11/Proyecto_Angular_POS) | `Angular` `C#` | Punto de venta moderno con Angular + C# (OpenCode) |
+| [** AcaLangCompiler**](https://github.com/Carlosgg11/AcaLangCompiler) | `Java` `ANTLR` | Compilador completo con análisis léxico, sintáctico y semántico |
+| [** Analizador Léxico Web**](https://github.com/Carlosgg11/Analizador-lexico-web) | `JavaScript` | Analizador de código fuente para 10 lenguajes |
 
-### 🔬 MATLAB y Más
+###  Sistemas Operativos y Concurrencia
 
 | Proyecto | Tecnología | Descripción |
 |:---------|:-----------|:------------|
-| [**📐 Derivadas e Integrales**](https://github.com/Carlosgg11/Derivatives-and-integrals-calculator-in-Spanish) | `Java` | Calculadora con graficador de funciones |
-| [**🧮 Métodos Numéricos**](https://github.com/Carlosgg11/M-todos-num-ricos-para-solucionar-aproximaciones-de-problemas-complejos.-) | `MATLAB` | Aproximaciones a cero en funciones |
-| [**💡 Lámpara Inteligente**](https://github.com/Carlosgg11/CodigoArduino_LamparaInteligente) | `C++` `Arduino` | Sensor de luminosidad automático |
+| [** Gestión de Procesos**](https://github.com/Carlosgg11/Proyecto-de-gesti-n-de-procesos.-) | `C++` | Simulación CPU + RAM con FCFS, SJF, RR |
+| [** Simulador de Hilos**](https://github.com/Carlosgg11/Simulaci-n-de-hilos-en-C-) | `C++` | Demostración de hilos en paralelo |
+| [** Filósofos Comensales**](https://github.com/Carlosgg11/Simulador-de-Concurrencia-y-Prevenci-n-de-Interbloqueos) | `C#` | Concurrencia y prevención de interbloqueos |
+| [** Simulador Deadlocks**](https://github.com/Carlosgg11/Interbloqueos-Deadlocks-en-C-) | `C` | Algoritmos con y sin deadlock |
 
-### 🔒 Privados (en desarrollo)
+###  MATLAB y Más
+
+| Proyecto | Tecnología | Descripción |
+|:---------|:-----------|:------------|
+| [** Derivadas e Integrales**](https://github.com/Carlosgg11/Derivatives-and-integrals-calculator-in-Spanish) | `Java` | Calculadora con graficador de funciones |
+| [** Métodos Numéricos**](https://github.com/Carlosgg11/M-todos-num-ricos-para-solucionar-aproximaciones-de-problemas-complejos.-) | `MATLAB` | Aproximaciones a cero en funciones |
+| [** Lámpara Inteligente**](https://github.com/Carlosgg11/CodigoArduino_LamparaInteligente) | `C++` `Arduino` | Sensor de luminosidad automático |
+
+###  Privados (en desarrollo)
 
 | Proyecto | Tecnología |
 |:---------|:-----------|
-| **🌐 NexoTech** (Frontend + Backend) | En desarrollo |
-| **🗄️ Ecosistema BD Políglota** | `Python` - UMG 2026 |
-| **🏪 Proyecto POS** | `C#` |
-| **🌺 floristeria-salmo23** | `C#` |
-| **📱 Proyecto Desarrollo Web** | `HTML` |
+| ** NexoTech** (Frontend + Backend) | En desarrollo |
+| ** Ecosistema BD Políglota** | `Python` - UMG 2026 |
+| ** Proyecto POS** | `C#` |
+| ** floristeria-salmo23** | `C#` |
+| ** Proyecto Desarrollo Web** | `HTML` |
 
 ---
 
-## 📊 Estadísticas
+##  Estadísticas
 
 <div align="center">
 
@@ -109,18 +109,18 @@ intereses: [Compiladores, SO, BD, Arduino, Desarrollo Web]
 
 ---
 
-## 🎯 Áreas de Interés
+##  Áreas de Interés
 
 ```
-🔧 Compiladores y Lenguajes     🖥️ Sistemas Operativos
-🗄️ Bases de Datos               ⚡ Sistemas Embebidos (Arduino)
-🌐 Desarrollo Web                🏗️ Arquitectura de Software
-📊 Gestión de Procesos           🔒 Concurrencia y Paralelismo
+ Compiladores y Lenguajes      Sistemas Operativos
+ Bases de Datos                Sistemas Embebidos (Arduino)
+ Desarrollo Web                 Arquitectura de Software
+ Gestión de Procesos            Concurrencia y Paralelismo
 ```
 
 ---
 
-## 🤝 Conectemos
+##  Conectemos
 
 <p align="center">
   <a href="https://github.com/Carlosgg11">
@@ -141,5 +141,5 @@ intereses: [Compiladores, SO, BD, Arduino, Desarrollo Web]
   <br>
   <img src="https://readme-typing-svg.herokuapp.com/api?lines=%C2%A1Gracias+por+visitar+mi+perfil!;No+dudes+en+conectar+%F0%9F%9A%80&width=400&height=100&font=Source%20Code%20Pro&size=20&duration=2000&pause=2000&center=true&repeat=true&background=000000&color=00FFAA" alt="Typing SVG Footer">
   <br>
-  <sub>⭐️ Si algo de mi trabajo te gusta, ¡no olvides darle estrella!</sub>
+  <sub> Si algo de mi trabajo te gusta, ¡no olvides darle estrella!</sub>
 </p>
