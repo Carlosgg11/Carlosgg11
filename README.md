@@ -1,37 +1,38 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/api?lines=Carlos+Maldonado;Software+Developer;Engineering+Student;Problem+Solver&width=600&height=200&font=Source%20Code%20Pro&size=30&duration=3000&pause=1000&center=true&repeat=true&background=000000&color=00FFAA" alt="Typing SVG">
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Carlos_Maldonado-2b3137?style=for-the-badge&logo=github&label=Carlosgg11&color=2b3137" alt="Header">
+  <br>
+</p>
 
 <p align="center">
   <a href="https://github.com/Carlosgg11">
-    <img src="https://img.shields.io/github/followers/Carlosgg11?style=for-the-badge&logo=github&label=Followers&color=2b3137" alt="Followers">
+    <img src="https://img.shields.io/github/followers/Carlosgg11?style=for-the-badge&logo=github&label=Seguidores&color=2b3137" alt="Seguidores">
   </a>
   <a href="https://github.com/Carlosgg11?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-21-6a0dad?style=for-the-badge&logo=github" alt="Repos">
+    <img src="https://img.shields.io/badge/Repositorios-21-6a0dad?style=for-the-badge&logo=github" alt="Repos">
   </a>
   <a href="https://github.com/Carlosgg11?tab=stars">
-    <img src="https://img.shields.io/badge/Stars-0-00b4d8?style=for-the-badge&logo=github" alt="Stars">
+    <img src="https://img.shields.io/badge/Estrellas-0-00b4d8?style=for-the-badge&logo=github" alt="Estrellas">
   </a>
 </p>
 
 ---
 
-## About Me
+## Sobre mí
 
 ```yaml
-name: Carlos Maldonado
-username: Carlosgg11
-location: Guatemala
-education: Systems Engineering - UMG
-languages: [Java, C#, Python, JavaScript, C++]
-interests: [Compilers, OS, Databases, Arduino, Web Development]
+nombre:     Carlos Maldonado
+usuario:    Carlosgg11
+ubicacion:  Guatemala
+estudio:    Ingenieria en Sistemas - UMG
+lenguajes:  [Java, C#, Python, JavaScript, C++]
+intereses:  [Compiladores, SO, Bases de Datos, Arduino, Desarrollo Web]
 ```
 
-> Systems Engineering student passionate about software development, from compilers to embedded systems. I enjoy building projects that solve real problems and understanding how things work from the inside out.
+> Estudiante de Ingeniería en Sistemas apasionado por el desarrollo de software, desde compiladores hasta sistemas embebidos. Me gusta crear proyectos que resuelvan problemas reales y entender como funcionan las cosas desde adentro.
 
 ---
 
-## Tech Stack
+## Tecnologias
 
 <div align="center">
 
@@ -45,12 +46,12 @@ interests: [Compilers, OS, Databases, Arduino, Web Development]
 ![Java](https://img.shields.io/badge/Java-17-b07219?style=for-the-badge&logo=java)
 ![Python](https://img.shields.io/badge/Python-3.x-3572A5?style=for-the-badge&logo=python)
 
-### Systems & Hardware
+### Sistemas y Hardware
 ![C++](https://img.shields.io/badge/C++-11-00599c?style=for-the-badge&logo=cplusplus)
 ![Arduino](https://img.shields.io/badge/Arduino-00979d?style=for-the-badge&logo=arduino)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076be?style=for-the-badge&logo=matlab)
 
-### Databases
+### Bases de Datos
 ![MySQL](https://img.shields.io/badge/MySQL-8-4479a1?style=for-the-badge&logo=mysql)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-336791?style=for-the-badge&logo=postgresql)
 
@@ -58,86 +59,77 @@ interests: [Compilers, OS, Databases, Arduino, Web Development]
 
 ---
 
-## Featured Repositories
+## Proyectos Destacados
 
-### Main Projects
+### Principales
 
-| Project | Tech | Description |
-|:--------|:-----|:------------|
-| [FlowerSys-Salmo23](https://github.com/Carlosgg11/FlowerSys-Salmo23) | `HTML` `C#` | Management system for a flower shop - process automation |
-| [Proyecto_Angular_POS](https://github.com/Carlosgg11/Proyecto_Angular_POS) | `Angular` `C#` | Point of sale built with Angular + C# (OpenCode) |
-| [AcaLangCompiler](https://github.com/Carlosgg11/AcaLangCompiler) | `Java` `ANTLR` | Full compiler with lexical, syntactic and semantic analysis |
-| [Analizador Lexico Web](https://github.com/Carlosgg11/Analizador-lexico-web) | `JavaScript` | Source code analyzer supporting 10 programming languages |
+| Proyecto | Tecnologia | Descripcion |
+|:---------|:-----------|:------------|
+| [FlowerSys-Salmo23](https://github.com/Carlosgg11/FlowerSys-Salmo23) | `HTML` `C#` | Sistema integral para floristeria - automatizacion de procesos internos |
+| [Proyecto_Angular_POS](https://github.com/Carlosgg11/Proyecto_Angular_POS) | `Angular` `C#` | Punto de venta moderno con Angular + C# (OpenCode) |
+| [AcaLangCompiler](https://github.com/Carlosgg11/AcaLangCompiler) | `Java` `ANTLR` | Compilador con analisis lexico, sintactico y semantico |
+| [Analizador Lexico Web](https://github.com/Carlosgg11/Analizador-lexico-web) | `JavaScript` | Analizador de codigo fuente para 10 lenguajes de programacion |
 
-### Operating Systems & Concurrency
+### Sistemas Operativos y Concurrencia
 
-| Project | Tech | Description |
-|:--------|:-----|:------------|
-| [Process Manager](https://github.com/Carlosgg11/Proyecto-de-gesti-n-de-procesos.-) | `C++` | CPU + RAM simulation with FCFS, SJF, RR algorithms |
-| [Thread Simulator](https://github.com/Carlosgg11/Simulaci-n-de-hilos-en-C-) | `C++` | Parallel thread execution demonstration |
-| [Dining Philosophers](https://github.com/Carlosgg11/Simulador-de-Concurrencia-y-Prevenci-n-de-Interbloqueos) | `C#` | Concurrency and deadlock prevention |
-| [Deadlock Simulator](https://github.com/Carlosgg11/Interbloqueos-Deadlocks-en-C-) | `C` | Algorithms with and without deadlocks |
+| Proyecto | Tecnologia | Descripcion |
+|:---------|:-----------|:------------|
+| [Gestion de Procesos](https://github.com/Carlosgg11/Proyecto-de-gesti-n-de-procesos.-) | `C++` | Simulacion CPU + RAM con FCFS, SJF, RR |
+| [Simulador de Hilos](https://github.com/Carlosgg11/Simulaci-n-de-hilos-en-C-) | `C++` | Demostracion de hilos ejecutandose en paralelo |
+| [Filosofos Comensales](https://github.com/Carlosgg11/Simulador-de-Concurrencia-y-Prevenci-n-de-Interbloqueos) | `C#` | Concurrencia y prevencion de interbloqueos |
+| [Simulador Deadlocks](https://github.com/Carlosgg11/Interbloqueos-Deadlocks-en-C-) | `C` | Algoritmos con y sin deadlock |
 
-### MATLAB & More
+### MATLAB y Otros
 
-| Project | Tech | Description |
-|:--------|:-----|:------------|
-| [Derivatives & Integrals Calculator](https://github.com/Carlosgg11/Derivatives-and-integrals-calculator-in-Spanish) | `Java` | Calculator with function grapher |
-| [Numerical Methods](https://github.com/Carlosgg11/M-todos-num-ricos-para-solucionar-aproximaciones-de-problemas-complejos.-) | `MATLAB` | Function zero approximation methods |
-| [Smart Lamp](https://github.com/Carlosgg11/CodigoArduino_LamparaInteligente) | `C++` `Arduino` | Automatic brightness sensor lamp |
+| Proyecto | Tecnologia | Descripcion |
+|:---------|:-----------|:------------|
+| [Calculadora de Derivadas e Integrales](https://github.com/Carlosgg11/Derivatives-and-integrals-calculator-in-Spanish) | `Java` | Calculadora con graficador de funciones |
+| [Metodos Numericos](https://github.com/Carlosgg11/M-todos-num-ricos-para-solucionar-aproximaciones-de-problemas-complejos.-) | `MATLAB` | Metodos de aproximacion a cero en funciones |
+| [Lampara Inteligente](https://github.com/Carlosgg11/CodigoArduino_LamparaInteligente) | `C++` `Arduino` | Lampara con sensor de luminosidad automatico |
 
-### Private (in development)
+### Privados (en desarrollo)
 
-| Project | Tech |
-|:--------|:-----|
-| NexoTech (Frontend + Backend) | In development |
-| Polyglot DB Ecosystem | `Python` - UMG 2026 |
-| Point of Sale System | `C#` |
+| Proyecto | Tecnologia |
+|:---------|:-----------|
+| NexoTech (Frontend + Backend) | En desarrollo |
+| Ecosistema BD Poliglota | `Python` - UMG 2026 |
+| Proyecto Punto de Ventas | `C#` |
 | floristeria-salmo23 | `C#` |
-| Web Development Project | `HTML` |
+| Proyecto Desarrollo Web | `HTML` |
 
 ---
 
-## Stats
-
-<div align="center">
-
-![Langs](https://github-readme-stats.vercel.app/api/top-langs?username=Carlosgg11&theme=dark&layout=compact)
-![Stats](https://github-readme-stats.vercel.app/api?username=Carlosgg11&show_owner=true&theme=dark)
-
-</div>
-
----
-
-## Areas of Interest
+## Areas de Interes
 
 ```
-Compilers & Languages        Operating Systems
-Databases                    Embedded Systems (Arduino)
-Web Development              Software Architecture
-Process Management           Concurrency & Parallelism
+Compiladores y Lenguajes        Sistemas Operativos
+Bases de Datos                  Sistemas Embebidos (Arduino)
+Desarrollo Web                  Arquitectura de Software
+Gestion de Procesos             Concurrencia y Paralelismo
 ```
 
 ---
 
-## Contact
+## Contacto
 
 <p align="center">
   <a href="https://github.com/Carlosgg11">
     <img src="https://img.shields.io/badge/GitHub-Carlosgg11-2b3137?style=for-the-badge&logo=github" alt="GitHub">
   </a>
-  <a href="mailto:maldonadofigueroacarlos@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail" alt="Email">
-  </a>
   <a href="https://www.linkedin.com/in/carlos-maldonado-982b55273">
     <img src="https://img.shields.io/badge/LinkedIn-Profile-0a66c2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+  <a href="mailto:maldonadofigueroacarlos@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contacto-ea4335?style=for-the-badge&logo=gmail" alt="Email">
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Carlosgg11/Carlosgg11/main/.github/footer-divider.svg" width="600px">
-  <br>
-  <img src="https://readme-typing-svg.herokuapp.com/api?lines=Thanks+for+visiting+my+profile;Feel+free+to+connect&width=400&height=80&font=Source%20Code%20Pro&size=20&duration=2000&pause=2000&center=true&repeat=true&background=000000&color=00FFAA" alt="Typing SVG Footer">
+  <sub>Gracias por visitar mi perfil. Si algo de mi trabajo te resulta util, no olvides darle estrella a los repositorios.</sub>
+  <br><br>
+  <sub>
+    <a href="#"><img src="https://img.shields.io/badge/Arriba-Regresar-2b3137?style=for-the-badge" alt="Regresar"></a>
+  </sub>
 </p>
